@@ -5,7 +5,7 @@
        light theme : accent #EA580C · body #24292F · muted #57606A
      Mọi widget đều có 2 nguồn <picture> cho dark/light.
 
-     Thẻ stats / top-langs / pin được workflow .github/workflows/readme-cards.yml
+     Thẻ stats / top-langs / pin / streak được workflow .github/workflows/readme-cards.yml
      tự tạo mỗi ngày vào thư mục profile/ (không dùng instance Vercel công cộng,
      vì chúng hay bị tắt → ảnh vỡ). Thêm pin mới: thêm step trong workflow đó.
      ══════════════════════════════════════════════════════════════════ -->
@@ -144,8 +144,8 @@
     </td>
     <td width="50%" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=XuanSang2005&hide_border=true&background=00000000&ring=F97316&fire=F97316&currStreakLabel=F97316&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&stroke=C9D1D9">
-        <img src="https://streak-stats.demolab.com?user=XuanSang2005&hide_border=true&background=00000000&ring=EA580C&fire=EA580C&currStreakLabel=EA580C&currStreakNum=24292F&sideNums=24292F&sideLabels=57606A&dates=57606A&stroke=24292F" alt="GitHub contribution streak">
+        <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg">
+        <img src="./profile/streak-light.svg" alt="GitHub contribution streak">
       </picture>
     </td>
   </tr>

@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/readme-cards.yml
+      - .github/scripts/**
 
 permissions:
   contents: write
@@ -26,6 +27,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: streak (dark + light)
+        run: node .github/scripts/streak-card.mjs ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: stats (dark)
         uses: stats-organization/github-readme-stats-action@v2
