@@ -1,0 +1,23 @@
+<svg width="400" height="120" viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId">
+  <!-- Thẻ tĩnh: repo Sundew là private (tài khoản khác) nên action không tạo được pin card. Sửa tay file này. -->
+  <title id="titleId">Sundew — AI bots that bait scammers and log their bank accounts</title>
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #EA580C; }
+    @supports(-moz-appearance: auto) { .header { font-size: 15.5px; } }
+    .description { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292F; }
+    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #24292F; }
+    .icon { fill: #EA580C; }
+  </style>
+  <g transform="translate(25, 35)">
+    <svg class="icon" x="0" y="-13" viewBox="0 0 16 16" width="16" height="16"><path fill-rule="evenodd" d="M3.75 2h3.5a.75.75 0 010 1.5h-3.5a.25.25 0 00-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 00.25-.25v-3.5a.75.75 0 011.5 0v3.5A1.75 1.75 0 0112.25 14h-8.5A1.75 1.75 0 012 12.25v-8.5C2 2.784 2.784 2 3.75 2zm6.854-1h4.146a.25.25 0 01.25.25v4.146a.25.25 0 01-.427.177L13.03 4.03 9.28 7.78a.75.75 0 01-1.06-1.06l3.75-3.75-1.543-1.543A.25.25 0 0110.604 1z"/></svg>
+    <text x="25" y="0" class="header">Sundew</text>
+  </g>
+  <g transform="translate(0, 55)">
+    <text class="description" x="25" y="-5"><tspan dy="1.2em" x="25">AI bots that bait scammers &amp; log their bank accounts</tspan></text>
+    <g transform="translate(30, 45)">
+      <circle cx="0" cy="-5" r="6" fill="#3572A5"/>
+      <text class="gray" x="15">Python</text>
+      <text class="gray" x="85">· MoMo Hackathon · live demo</text>
+    </g>
+  </g>
+</svg>

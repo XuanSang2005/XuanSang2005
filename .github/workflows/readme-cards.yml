@@ -59,68 +59,52 @@ jobs:
           path: profile/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: pin-Price_Sync (dark)
+      - name: pin-DACN_new (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=Price_Sync&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
-          path: profile/pin-Price_Sync-dark.svg
+          options: username=${{ github.repository_owner }}&repo=DACN_new&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-DACN_new-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: pin-Price_Sync (light)
+      - name: pin-DACN_new (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=Price_Sync&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
-          path: profile/pin-Price_Sync-light.svg
+          options: username=${{ github.repository_owner }}&repo=DACN_new&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-DACN_new-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: pin-English-App (dark)
+      - name: pin-IELTS-7.0 (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=English-App&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
-          path: profile/pin-English-App-dark.svg
+          options: username=${{ github.repository_owner }}&repo=IELTS-7.0&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-IELTS-7.0-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: pin-English-App (light)
+      - name: pin-IELTS-7.0 (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=English-App&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
-          path: profile/pin-English-App-light.svg
+          options: username=${{ github.repository_owner }}&repo=IELTS-7.0&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-IELTS-7.0-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: pin-IELTS-LERNING- (dark)
+      - name: pin-Folio-Book-Studio (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=IELTS-LERNING-&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
-          path: profile/pin-IELTS-LERNING--dark.svg
+          options: username=${{ github.repository_owner }}&repo=Folio-Book-Studio&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-Folio-Book-Studio-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: pin-IELTS-LERNING- (light)
+      - name: pin-Folio-Book-Studio (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=IELTS-LERNING-&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
-          path: profile/pin-IELTS-LERNING--light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: pin-YOLOHOME (dark)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=YOLOHOME&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
-          path: profile/pin-YOLOHOME-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: pin-YOLOHOME (light)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=YOLOHOME&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
-          path: profile/pin-YOLOHOME-light.svg
+          options: username=${{ github.repository_owner }}&repo=Folio-Book-Studio&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-Folio-Book-Studio-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards

@@ -85,42 +85,42 @@
 <table align="center">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/XuanSang2005/Price_Sync">
+      <a href="https://sundew.io.vn">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-Price_Sync-dark.svg">
-          <img src="./profile/pin-Price_Sync-light.svg" alt="Price_Sync — HQ to POS price & data sync middleware (Java, Spring Boot)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/sundew-dark.svg">
+          <img src="./profile/sundew-light.svg" alt="Sundew — AI bots that bait scammers and log their bank accounts (MoMo Hackathon)">
         </picture>
       </a>
-      <br><sub>HQ → POS data-sync middleware — Java 17 · Spring Boot 3 · PostgreSQL</sub>
+      <br><sub>Anti-scam AI bots · MoMo Hackathon — FastAPI · React · PostgreSQL · <a href="https://sundew.io.vn">live demo</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/XuanSang2005/English-App">
+      <a href="https://github.com/XuanSang2005/DACN_new">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-English-App-dark.svg">
-          <img src="./profile/pin-English-App-light.svg" alt="English-App — English learning app (TypeScript)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-DACN_new-dark.svg">
+          <img src="./profile/pin-DACN_new-light.svg" alt="DACN_new — Component Model Studio: requirements to a traced UML component diagram">
         </picture>
       </a>
-      <br><sub>English learning app — TypeScript end to end</sub>
+      <br><sub>Capstone @ HCMUT — requirements → traced UML component diagram, LLM steps checked by code</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/XuanSang2005/IELTS-LERNING-">
+      <a href="https://github.com/XuanSang2005/IELTS-7.0">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-IELTS-LERNING--dark.svg">
-          <img src="./profile/pin-IELTS-LERNING--light.svg" alt="IELTS-LERNING — IELTS study platform (TypeScript)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-IELTS-7.0-dark.svg">
+          <img src="./profile/pin-IELTS-7.0-light.svg" alt="IELTS-7.0 — IELTS study platform (TypeScript)">
         </picture>
       </a>
       <br><sub>Study platform for IELTS preparation</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/XuanSang2005/YOLOHOME">
+      <a href="https://github.com/XuanSang2005/Folio-Book-Studio">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-YOLOHOME-dark.svg">
-          <img src="./profile/pin-YOLOHOME-light.svg" alt="YOLOHOME — smart home project (TypeScript)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-Folio-Book-Studio-dark.svg">
+          <img src="./profile/pin-Folio-Book-Studio-light.svg" alt="Folio Book Studio — turns a manuscript into an illustrated book">
         </picture>
       </a>
-      <br><sub>Smart home dashboard — TypeScript in front, devices behind</sub>
+      <br><sub>Local-first studio: one manuscript → an illustrated book — React · Fastify · SQLite · Gemini</sub>
     </td>
   </tr>
 </table>
