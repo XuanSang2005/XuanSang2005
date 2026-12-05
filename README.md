@@ -5,11 +5,9 @@
        light theme : accent #EA580C · body #24292F · muted #57606A
      Mọi widget đều có 2 nguồn <picture> cho dark/light.
 
-     ⚠️ LƯU Ý: instance chính thức github-readme-stats.vercel.app đang bị
-     Vercel tạm dừng (DEPLOYMENT_PAUSED — kiểm tra 2026-07-09) nên README
-     dùng mirror github-readme-stats-sigma-five.vercel.app (đã verify sống).
-     Khi instance chính thức hoạt động lại, chỉ cần find/replace:
-       github-readme-stats-sigma-five.vercel.app → github-readme-stats.vercel.app
+     Thẻ stats / top-langs / pin được workflow .github/workflows/readme-cards.yml
+     tự tạo mỗi ngày vào thư mục profile/ (không dùng instance Vercel công cộng,
+     vì chúng hay bị tắt → ảnh vỡ). Thêm pin mới: thêm step trong workflow đó.
      ══════════════════════════════════════════════════════════════════ -->
 
 <!-- ─────────────────────────── HERO BANNER ─────────────────────────── -->
@@ -89,8 +87,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/XuanSang2005/Price_Sync">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=Price_Sync&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=Price_Sync&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C" alt="Price_Sync — HQ to POS price & data sync middleware (Java, Spring Boot)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-Price_Sync-dark.svg">
+          <img src="./profile/pin-Price_Sync-light.svg" alt="Price_Sync — HQ to POS price & data sync middleware (Java, Spring Boot)">
         </picture>
       </a>
       <br><sub>HQ → POS data-sync middleware — Java 17 · Spring Boot 3 · PostgreSQL</sub>
@@ -98,8 +96,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/XuanSang2005/English-App">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=English-App&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=English-App&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C" alt="English-App — English learning app (TypeScript)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-English-App-dark.svg">
+          <img src="./profile/pin-English-App-light.svg" alt="English-App — English learning app (TypeScript)">
         </picture>
       </a>
       <br><sub>English learning app — TypeScript end to end</sub>
@@ -109,8 +107,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/XuanSang2005/IELTS-LERNING-">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=IELTS-LERNING-&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=IELTS-LERNING-&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C" alt="IELTS-LERNING — IELTS study platform (TypeScript)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-IELTS-LERNING--dark.svg">
+          <img src="./profile/pin-IELTS-LERNING--light.svg" alt="IELTS-LERNING — IELTS study platform (TypeScript)">
         </picture>
       </a>
       <br><sub>Study platform for IELTS preparation</sub>
@@ -118,8 +116,8 @@
     <td width="50%" align="center">
       <a href="https://github.com/XuanSang2005/YOLOHOME">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=YOLOHOME&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=XuanSang2005&repo=YOLOHOME&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C" alt="YOLOHOME — smart home project (TypeScript)">
+          <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-YOLOHOME-dark.svg">
+          <img src="./profile/pin-YOLOHOME-light.svg" alt="YOLOHOME — smart home project (TypeScript)">
         </picture>
       </a>
       <br><sub>Smart home dashboard — TypeScript in front, devices behind</sub>
@@ -140,8 +138,8 @@
   <tr>
     <td width="50%" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=XuanSang2005&show_icons=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316&ring_color=F97316">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=XuanSang2005&show_icons=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C&ring_color=EA580C" alt="GitHub stats for XuanSang2005">
+        <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+        <img src="./profile/stats-light.svg" alt="GitHub stats for XuanSang2005">
       </picture>
     </td>
     <td width="50%" align="center">
@@ -154,8 +152,8 @@
   <tr>
     <td width="50%" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=XuanSang2005&layout=compact&langs_count=8&hide=html,css&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=XuanSang2005&layout=compact&langs_count=8&hide=html,css&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F" alt="Most used languages">
+        <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+        <img src="./profile/top-langs-light.svg" alt="Most used languages">
       </picture>
     </td>
     <td width="50%" align="center">
@@ -169,12 +167,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=XuanSang2005&bg_color=0D1117&color=C9D1D9&line=F97316&point=FBBF24&area=true&area_color=F97316&hide_border=true&radius=8">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XuanSang2005&bg_color=FFFFFF&color=24292F&line=EA580C&point=F97316&area=true&area_color=EA580C&hide_border=true&radius=8" alt="Contribution activity graph">
-  </picture>
-</p>
 
 <br>
 

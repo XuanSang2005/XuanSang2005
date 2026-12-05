@@ -1,0 +1,133 @@
+# Tự tạo các thẻ GitHub stats / top languages / pin repo dưới dạng SVG
+# và commit vào thư mục profile/ — README nhúng ảnh trực tiếp từ repo,
+# không phụ thuộc instance Vercel công cộng (hay bị tắt → ảnh vỡ).
+
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # mỗi ngày lúc 00:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/readme-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: stats (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316&ring_color=F97316
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: stats (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C&ring_color=EA580C
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: top-langs (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: top-langs (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-Price_Sync (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Price_Sync&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-Price_Sync-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-Price_Sync (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Price_Sync&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-Price_Sync-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-English-App (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=English-App&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-English-App-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-English-App (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=English-App&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-English-App-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-IELTS-LERNING- (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=IELTS-LERNING-&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-IELTS-LERNING--dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-IELTS-LERNING- (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=IELTS-LERNING-&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-IELTS-LERNING--light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-YOLOHOME (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=YOLOHOME&hide_border=true&bg_color=00000000&title_color=F97316&text_color=C9D1D9&icon_color=F97316
+          path: profile/pin-YOLOHOME-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: pin-YOLOHOME (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=YOLOHOME&hide_border=true&bg_color=00000000&title_color=EA580C&text_color=24292F&icon_color=EA580C
+          path: profile/pin-YOLOHOME-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "chore: update README cards" || exit 0
+          git pull --rebase
+          git push
