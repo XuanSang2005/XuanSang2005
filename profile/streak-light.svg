@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="t">
-  <title id="t">XuanSang2005: 1,119 contributions, current streak 1 days, longest streak 16 days</title>
+  <title id="t">XuanSang2005: 1,129 contributions, current streak 1 days, longest streak 16 days</title>
   <!-- Tạo tự động bởi .github/scripts/streak-card.mjs — đừng sửa tay. -->
   <style>
     .num { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #24292F; }
@@ -14,7 +14,7 @@
   <line x1="330" y1="28" x2="330" y2="170" stroke="#D0D7DE" stroke-width="1"/>
 
   <g text-anchor="middle">
-    <text class="num" x="82.5" y="79">1,119</text>
+    <text class="num" x="82.5" y="79">1,129</text>
     <text class="lbl" x="82.5" y="114">Total Contributions</text>
     <text class="date" x="82.5" y="145">Jul 1, 2025 - Present</text>
 
@@ -22,7 +22,7 @@
     <path transform="translate(239.5 19)" fill="#EA580C" d="M8 0C9 3 13 5.5 13 10.5 13 14.2 10.8 16.5 8 16.5S3 14.2 3 10.5C3 8.6 3.8 7.1 4.9 6.1 5 7.9 5.9 9.1 6.9 9.4 6.3 6.5 6.9 2.6 8 0Z"/>
     <text class="num" x="247.5" y="81">1</text>
     <text class="cur" x="247.5" y="135">Current Streak</text>
-    <text class="date" x="247.5" y="160">Dec 7</text>
+    <text class="date" x="247.5" y="160">Dec 9</text>
 
     <text class="num" x="412.5" y="79">16</text>
     <text class="lbl" x="412.5" y="114">Longest Streak</text>
